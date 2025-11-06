@@ -4,7 +4,7 @@ function [status, result, cmd_full] = msf_system(cmd)
 % Places a system call, works for Mac/PC
 
 if (ismac) || (isunix)
-    cmd_full = [getenv('SHELL') ' --login -c '' ' cmd ' '' '];
+    cmd_full = [getenv('SHELL') ' -c '' ' cmd ' '' '];
 else
     cmd_full = cmd;
 end
